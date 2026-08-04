@@ -30,6 +30,10 @@ a{
     margin: 0 10px;
 }
 
+a.active{
+    color: red;
+}
+
 .navbar button{
     background-color: black;
     color: white;
