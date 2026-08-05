@@ -28,6 +28,11 @@ a{
   margin: 0 10px;
 }
 
+a.active{
+  color: red;
+  font-weight: bold;
+}
+
 .navbar button{
   background-color: black;
   color: white;
