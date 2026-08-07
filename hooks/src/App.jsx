@@ -1,8 +1,3 @@
-// useContext
-// useReducer
-// useLayoutEffect
-// Custom Hook
-
 import React, { useCallback, useState } from 'react'
 import Header from './components/Header'
 
